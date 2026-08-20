@@ -112,7 +112,7 @@ function App() {
     ))}
 
     <a
-      href="/Bhavyasree_Resume.pdf"
+      href="/Bhavya_resume.pdf"
       download
       className="nav-resume"
     >
