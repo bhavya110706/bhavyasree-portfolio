@@ -190,7 +190,7 @@ function App() {
               <p className="side-copy">I enjoy transforming raw information into clear stories and useful insights. Alongside analytics, I bring hands-on web development experience and a curiosity for AI and emerging technology.</p>
             </Reveal>
             <div className="stats-grid">
-              <Reveal><div className="stat-card"><strong>8.26</strong><span>Current CGPA</span></div></Reveal>
+              <Reveal><div className="stat-card"><strong>8.43</strong><span>Current CGPA</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02</strong><span>Internship experiences</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02+</strong><span>Featured projects</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02</strong><span>Competition prizes</span></div></Reveal>
