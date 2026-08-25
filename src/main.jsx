@@ -11,8 +11,8 @@ const navItems = ["Home", "About", "Skills", "Experience", "Projects", "Contact"
 
 const skills = [
   { group: "Data & Analytics", icon: <BarChart3 />, items: ["Python", "Pandas", "NumPy", "Excel", "Matplotlib", "Plotly", "EDA", "Data Cleaning"] },
-  { group: "Databases", icon: <Database />, items: ["SQL", "SQLite", "SQLAlchemy", "JOIN", "GROUP BY", "Window Functions"] },
-  { group: "Development", icon: <Code2 />, items: ["HTML", "CSS", "JavaScript", "Three.js", "React", "Git", "GitHub"] },
+  { group: "Databases", icon: <Database />, items: ["SQL", "SQLite"] },
+  { group: "Development", icon: <Code2 />, items: ["HTML", "CSS", "JavaScript", "React.js", "Git", "GitHub"] },
   { group: "Core Strengths", icon: <BrainCircuit />, items: ["Analytical Thinking", "Problem Solving", "Communication", "Team Collaboration"] }
 ];
 
@@ -190,7 +190,7 @@ function App() {
               <p className="side-copy">I enjoy transforming raw information into clear stories and useful insights. Alongside analytics, I bring hands-on web development experience and a curiosity for AI and emerging technology.</p>
             </Reveal>
             <div className="stats-grid">
-              <Reveal><div className="stat-card"><strong>8.43</strong><span>Current CGPA</span></div></Reveal>
+              <Reveal><div className="stat-card"><strong>8.29</strong><span>Current CGPA</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02</strong><span>Internship experiences</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02+</strong><span>Featured projects</span></div></Reveal>
               <Reveal><div className="stat-card"><strong>02</strong><span>Competition prizes</span></div></Reveal>
