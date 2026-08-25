@@ -21,8 +21,7 @@ const skills = [
       "Plotly",
       "EDA",
       "Data Cleaning",
-      "SQL",
-      "SQLite"
+      "SQL"
     ]
   },
 
