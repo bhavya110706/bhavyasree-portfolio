@@ -1,9 +1,25 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
-  ArrowDownRight, ArrowUpRight, BarChart3, BrainCircuit, BriefcaseBusiness,
-  Code2, Download, ExternalLink, Github, GraduationCap, Linkedin, Mail,
-  Menu, Trophy, X, Database, Sparkles, Award, Cpu
+  ArrowDownRight,
+  ArrowUpRight,
+  BarChart3,
+  BrainCircuit,
+  BriefcaseBusiness,
+  Code2,
+  Download,
+  ExternalLink,
+  Github,
+  GraduationCap,
+  Linkedin,
+  Mail,
+  Menu,
+  Trophy,
+  X,
+  Database,
+  Sparkles,
+  Award,
+  Cpu
 } from "lucide-react";
 import "./styles.css";
 
@@ -34,14 +50,14 @@ const skills = [
   {
     group: "Development",
     icon: <Code2 />,
-    items: ["HTML", "CSS", "JavaScript", "React.js", "Git", "GitHub"]
+    items: ["HTML", "CSS", "JavaScript", "React.js", "Git"]
   },
 
   {
     group: "Core Strengths",
     icon: <BrainCircuit />,
     items: [
-      "Analytical Thinking",
+      "Self-Motivation",
       "Problem Solving",
       "Communication",
       "Team Collaboration"
@@ -61,7 +77,7 @@ const experiences = [
   {
     role: "Front-End Developer Intern",
     company: "Poorit Technologies",
-    period: "1 Month",
+    period: "Jun 2025 — Jul 2025",
     type: "Remote",
     description:
       "Improved website responsiveness, accessibility, and user experience by developing responsive web interfaces using HTML, CSS, and JavaScript while collaborating with the development team."
@@ -112,9 +128,9 @@ function App() {
 
   useEffect(() => {
     const revealObserver = new IntersectionObserver(
-      entries =>
+      (entries) =>
         entries.forEach(
-          entry =>
+          (entry) =>
             entry.isIntersecting &&
             entry.target.classList.add("visible")
         ),
@@ -123,12 +139,12 @@ function App() {
 
     document
       .querySelectorAll(".reveal")
-      .forEach(el => revealObserver.observe(el));
+      .forEach((el) => revealObserver.observe(el));
 
     const sectionObserver = new IntersectionObserver(
-      entries =>
+      (entries) =>
         entries.forEach(
-          entry =>
+          (entry) =>
             entry.isIntersecting &&
             setActive(entry.target.dataset.nav)
         ),
@@ -137,7 +153,7 @@ function App() {
 
     document
       .querySelectorAll("[data-nav]")
-      .forEach(el => sectionObserver.observe(el));
+      .forEach((el) => sectionObserver.observe(el));
 
     return () => {
       revealObserver.disconnect();
@@ -149,6 +165,7 @@ function App() {
 
   return (
     <>
+      {/* NAVIGATION */}
       <header className="nav-wrap">
         <nav className="nav container">
 
@@ -161,7 +178,7 @@ function App() {
           </a>
 
           <div className={`nav-links ${menuOpen ? "open" : ""}`}>
-            {navItems.map(item => (
+            {navItems.map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase()}`}
@@ -441,7 +458,7 @@ function App() {
 
                     <div className="skill-tags">
 
-                      {skill.items.map(item => (
+                      {skill.items.map((item) => (
                         <span key={item}>
                           {item}
                         </span>
@@ -573,7 +590,7 @@ function App() {
 
             <div className="projects-list">
 
-              {projects.map(project => (
+              {projects.map((project) => (
 
                 <Reveal key={project.title}>
 
@@ -659,7 +676,7 @@ function App() {
 
                       <div className="project-tags">
 
-                        {project.tags.map(tag => (
+                        {project.tags.map((tag) => (
                           <span key={tag}>
                             {tag}
                           </span>
@@ -715,6 +732,7 @@ function App() {
 
           <div className="container">
 
+            {/* EDUCATION */}
             <Reveal>
 
               <p className="section-label">
@@ -745,7 +763,7 @@ function App() {
                     </p>
 
                     <strong>
-                      CGPA: 8.26
+                      CGPA: 8.29
                     </strong>
 
                   </div>
@@ -804,6 +822,7 @@ function App() {
 
             </Reveal>
 
+            {/* RECOGNITION */}
             <Reveal>
 
               <div className="recognition-section">
@@ -819,7 +838,6 @@ function App() {
                     <Award />
 
                     <p>
-
                       <strong>
                         2nd Prize — CSP Expo
                       </strong>
@@ -827,7 +845,6 @@ function App() {
                       <span>
                         Automated Lighting & Climate Control System for Poultry Farm
                       </span>
-
                     </p>
 
                   </div>
@@ -837,7 +854,6 @@ function App() {
                     <Award />
 
                     <p>
-
                       <strong>
                         3rd Prize — AI Ignite Hackathon
                       </strong>
@@ -845,7 +861,6 @@ function App() {
                       <span>
                         AI-powered Job Recommender Web Application
                       </span>
-
                     </p>
 
                   </div>
@@ -855,7 +870,23 @@ function App() {
                     <Sparkles />
 
                     <p>
+                      <strong>
+                        Top 3 Writer — TheFavouriteTales
+                      </strong>
 
+                      <span>
+                        Selected among the Top 3 Writers and became a Co-Author of
+                        "Unbounded Expressions."
+                      </span>
+                    </p>
+
+                  </div>
+
+                  <div>
+
+                    <Sparkles />
+
+                    <p>
                       <strong>
                         Generative AI Workshop
                       </strong>
@@ -863,7 +894,6 @@ function App() {
                       <span>
                         Participated in a workshop conducted at VIT Vellore
                       </span>
-
                     </p>
 
                   </div>
