@@ -50,7 +50,7 @@ const skills = [
   {
     group: "Development",
     icon: <Code2 />,
-    items: ["HTML", "CSS", "JavaScript", "React.js", "Git"]
+    items: ["HTML", "CSS", "JavaScript", "React.js"]
   },
 
   {
